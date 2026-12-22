@@ -2,13 +2,57 @@
 <html lang="tr">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>İletişim</title>
+    <title>SONAT Sanat Atölyesi</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        header, footer { background: #002A50; color: white; padding: 15px; }
+        nav { background: #B8390A; padding: 12px; }
+        nav a { color: white; margin-right: 18px; text-decoration: none; }
+        main { padding: 15px 0; }
+        img { max-width: 100%; }
+        .galeri { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; }
+        .kutu { border: 1px solid #ccc; padding: 10px; text-align: center; }
+        .kutu img { width: 100%; height: 150px; object-fit: cover; }
+        label { display: block; margin-top: 10px; }
+        input, textarea, select { width: 100%; max-width: 420px; padding: 7px; }
+    </style>
 </head>
 <body>
-    <hl>İletişim</hl>
-    <p>Adres, telefon ve e-posta bilgilerimiz.</p>
-     <!-- Ana sayfaya dönüş bağlantısı -->
-     <a href="index.html">Ana Sayfaya Dön</a></a>
+<header><h1>SONAT Sanat Atölyesi</h1></header>
+<nav>
+    <a href="index.html">Ana Sayfa</a>
+    <a href="hakkimizda.html">Hakkımızda</a>
+    <a href="iletisim.html">İletişim</a>
+    <a href="galeri.html">Galeri</a>
+</nav>
+<main>
+    <h2>İletişim</h2>
+    <p>Adres: Alanya / Antalya</p>
+    <p>Telefon: +90 536 476 32 55</p>
+    <p>E-posta: bilgi@sonatsanat.com</p>
+
+    <h3>Bize Mesaj Gönderin</h3>
+    <form action="#" method="post">
+        <label for="ad">Ad Soyad:</label>
+        <input type="text" id="ad" name="ad" required>
+
+        <label for="eposta">E-posta:</label>
+        <input type="email" id="eposta" name="eposta" required>
+
+        <label for="konu">Konu:</label>
+        <select id="konu" name="konu">
+            <option value="muzik">Müzik eğitimi</option>
+            <option value="resim">Resim eğitimi</option>
+            <option value="diger">Diğer</option>
+        </select>
+
+        <label for="mesaj">Mesaj:</label>
+        <textarea id="mesaj" name="mesaj" rows="5"></textarea>
+
+        <button type="submit">Gönder</button>
+        <button type="reset">Temizle</button>
+    </form>
+</main>
+<footer><p>© 2026 SONAT Sanat Atölyesi</p></footer>
 </body>
 </html>

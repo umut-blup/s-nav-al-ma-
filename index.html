@@ -2,24 +2,43 @@
 <html lang="tr">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ana Sayfa - Müzik Atölyesi</title>
+    <title>SONAT Sanat Atölyesi</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        header, footer { background: #002A50; color: white; padding: 15px; }
+        nav { background: #B8390A; padding: 12px; }
+        nav a { color: white; margin-right: 18px; text-decoration: none; }
+        main { padding: 15px 0; }
+        img { max-width: 100%; }
+        .galeri { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; }
+        .kutu { border: 1px solid #ccc; padding: 10px; text-align: center; }
+        .kutu img { width: 100%; height: 150px; object-fit: cover; }
+        label { display: block; margin-top: 10px; }
+        input, textarea, select { width: 100%; max-width: 420px; padding: 7px; }
+    </style>
 </head>
-
 <body>
-    <hl>Müzik Atölyesine Hoş Geldiniz</hl>
-    <p>Buradan sitemizin diğer bölümlerine giriş yapabilirsiniz :</p>
-    <!-- Diğer 4 sayfaya giden bağlantılar -->
-    <nav>
-        <ul>
-            <li><a href ="hakkimizda.html">Hakkımızda</a></li>
-            <li><a href = "dersler.html">Müzik</a></li>
-            <li><a href = "galeri.html">Galeri</a></li>
-            <li><a href = "iletisim.html">iletişim</a></li>
-        </ul>
-    </nav>
-
-    <hr>
-    <p>Ana sayfa içerikleri burada yer alır.</p>
+<header><h1>SONAT Sanat Atölyesi</h1></header>
+<nav>
+    <a href="index.html">Ana Sayfa</a>
+    <a href="hakkimizda.html">Hakkımızda</a>
+    <a href="iletisim.html">İletişim</a>
+    <a href="galeri.html">Galeri</a>
+</nav>
+<main>
+    <h2>Sanatla Kendinizi Keşfedin</h2>
+    <img src="resimler/logo.jpg" alt="SONAT Sanat Atölyesi logosu" width="180">
+    <p>SONAT Sanat Atölyesi; çocukların, gençlerin ve yetişkinlerin
+    sanatsal ve kültürel gelişimlerini destekleyen bir eğitim merkezidir.</p>
+    <p>Müzik, resim, halk oyunları ve akıl oyunları alanlarında
+    eğitim ve atölye çalışmaları düzenliyoruz.</p>
+    <h3>Eğitimlerimiz</h3>
+    <ul>
+        <li>Müzik eğitimleri</li>
+        <li>Resim çalışmaları</li>
+        <li>Halk oyunları</li>
+    </ul>
+</main>
+<footer><p>© 2026 SONAT Sanat Atölyesi</p></footer>
 </body>
 </html>
